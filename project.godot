@@ -1,0 +1,42 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+config/name="HyperFPS"
+run/main_scene="res://scenes/Main.tscn"
+
+[autoload]
+Game="*res://src/singletons/Game.gd"
+InputManager="*res://src/singletons/InputManager.gd"
+Settings="*res://src/singletons/Settings.gd"
+SceneLoader="*res://src/singletons/SceneLoader.gd"
+Save="*res://src/singletons/Save.gd"
+Audio="*res://src/singletons/Audio.gd"
+Effects="*res://src/singletons/Effects.gd"
+
+[display]
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+renderer/rendering_method="forward_plus"
+anti_aliasing/quality/msaa_3d=2
+anti_aliasing/quality/taa=true
+anti_aliasing/quality/use_debanding=true
+shadows/soft_shadows_filter_quality=2
+ssao/quality=1
+sdfgi/enabled=false
+screen_space_reflections/enabled=true
+volumetric_fog/enable=true
+
+[input]
+# Intentionally minimal; actions are (re)created at runtime by InputManager.
