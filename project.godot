@@ -1,0 +1,23 @@
+config_version=5
+
+[application]
+config/name="Hyperreal Shooter"
+run/main_scene="res://scenes/main/Main.tscn"
+
+[audio]
+bus_layout="res://config/DefaultBusLayout.tres"
+
+[autoload]
+EventBus="*res://scripts/autoload/EventBus.gd"
+InputManager="*res://scripts/autoload/InputManager.gd"
+SceneLoader="*res://scripts/autoload/SceneLoader.gd"
+QualityManager="*res://scripts/autoload/QualityManager.gd"
+GameConfig="*res://scripts/autoload/GameConfig.gd"
+Time="*res://scripts/autoload/Time.gd"
+SaveManager="*res://scripts/autoload/SaveManager.gd"
+AudioManager="*res://scripts/autoload/AudioManager.gd"
+ObjectPool="*res://scripts/autoload/ObjectPool.gd"
+DebugOverlay="*res://scripts/autoload/DebugOverlay.gd"
+
+[rendering]
+rendering/environment/defaults/default_environment="res://resources/environment/default_env.tres"
