@@ -1,0 +1,6 @@
+{
+  "low": { "render_scale": 0.7, "shadows": "low", "gi": "off", "aa": "fxaa" },
+  "medium": { "render_scale": 0.85, "shadows": "medium", "gi": "sdfgi", "aa": "taa" },
+  "high": { "render_scale": 1.0, "shadows": "high", "gi": "sdfgi", "aa": "taa" },
+  "ultra": { "render_scale": 1.0, "shadows": "ultra", "gi": "sdfgi", "aa": "taa+fsr2" }
+}
