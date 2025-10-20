@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3]
+
+[node name="TestRange" type="Node3D"]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.902, 0.345, -0.26, 0, 0.607, 0.795, 0.432, -0.717, 0.547, 0, 6, 0)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+shape = SubResource(1)
+
+[sub_resource type="BoxShape3D" id=1]
+size = Vector3(100, 1, 100)
